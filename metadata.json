@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "TopTapShop",
+  "description": "A child-friendly classic supermarket self-checkout app using real NFC tags for products and a rechargeable debit card, with a PIN-protected parent admin area.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
