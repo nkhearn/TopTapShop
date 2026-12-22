@@ -35,8 +35,8 @@ jobs:
         with:
           packages: platform-tools
 
-      - name: Install Android API 37
-        run: sdkmanager --channel=3 'platforms;android-37'
+      - name: Install Android API 36
+        run: sdkmanager 'platforms;android-36'
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
